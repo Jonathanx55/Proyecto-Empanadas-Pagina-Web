@@ -1,0 +1,132 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Recetas Dominicanas - Sabores Criollos</title>
+  <link href="https://fonts.googleapis.com/css2?family=Lora:wght@400;700&family=Montserrat:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="Style.css">
+</head>
+<body>
+
+<header class="site-header">
+  <div class="container header-inner">
+    <h1 id="main-title">Empanadas de Plátano Verde</h1>
+    <button id="hamburger-btn" class="hamburger" aria-label="Abrir menú" aria-expanded="false" aria-controls="main-nav">☰</button>
+    <nav id="main-nav" class="nav" aria-hidden="true">
+      <a href="#about">Sobre el proyecto</a>
+      <a href="#recetas">Recetas</a>
+      <a href="#contact">Contacto</a>
+    </nav>
+  </div>
+</header>
+
+<div class="welcome-message" id="welcome"></div>
+
+  <main class="container">
+    <section class="hero" id="about">
+      <img src="Empanada.jpg" alt="Empanadas de plátano verde" class="hero-img">
+      <div class="intro">
+        <h2>Recuperando sabores tradicionales</h2>
+        <p class="intro-paragraph">
+          Este proyecto muestra una colección de recetas dominicanas centradas en empanadas hechas con plátano verde.
+          Incluye ingredientes, pasos, una tabla comparativa de versiones (veggie / pollo / queso), y un formulario para que tus amigos envíen comentarios.
+        </p>
+      </div>
+    </section>
+
+    <!-- Sección dinámica: contenido obtenido desde una API pública -->
+    <!-- (Movida más abajo, antes del formulario de contacto) -->
+
+    <!-- Lista -->
+    <section id="recetas" class="features">
+      <h2>Tipos de empanadas</h2>
+
+      <ul class="list-unordered">
+        <li>Empanada de queso</li>
+        <li>Empanada de pollo</li>
+        <li>Empanada vegetariana</li>
+      </ul>
+
+      <h3>Pasos generales</h3>
+      <ol class="list-ordered">
+        <li>Pelar y hervir el plátano.</li>
+        <li>Moler y amasar hasta obtener masa.</li>
+        <li>Formar, rellenar y freír o hornear.</li>
+      </ol>
+    </section>
+
+    <!-- Tabla -->
+    <section class="table-section">
+      <h2>Comparativa de versiones</h2>
+      <table class="info-table">
+        <thead>
+          <tr>
+            <th>Versión</th>
+            <th>Tiempo (min)</th>
+            <th>Dificultad</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>Queso</td>
+            <td>40</td>
+            <td>Fácil</td>
+          </tr>
+          <tr>
+            <td>Pollo</td>
+            <td>60</td>
+            <td>Intermedia</td>
+          </tr>
+          <tr>
+            <td>Vegetariana</td>
+            <td>50</td>
+            <td>Intermedia</td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+
+    <!-- Formulario -->
+    <!-- Sección dinámica: contenido obtenido desde una API pública -->
+    <section id="contenido-dinamico" class="dynamic-section">
+      <h2>Frases Inspiradoras</h2>
+      <div class="api-container">
+        <button id="load-quote-btn" class="btn">Cargar frase</button>
+        <div id="quote-container" aria-live="polite" class="quote-box"></div>
+        <div id="quote-error" role="status" aria-live="polite" class="error-message"></div>
+      </div>
+    </section>
+
+    <section id="contact" class="contact-section">
+      <h2>Deja tu comentario</h2>
+      <form class="contact-form" action="#" method="post">
+        <label for="name">Nombre</label>
+        <input id="name" name="name" type="text" placeholder="Tu nombre" required>
+
+        <label for="email">Correo</label>
+        <input id="email" name="email" type="email" placeholder="tu@ejemplo.com" required>
+
+        <label for="message">Comentario</label>
+        <textarea id="message" name="message" rows="5" placeholder="Escribe tu opinión..." required></textarea>
+
+        <button class="btn" type="submit">Enviar comentario</button>
+      </form>
+    </section>
+
+    <!-- Enlace externo -->
+    <section class="more-info">
+      <p>Si quieres aprender más sobre la cocina dominicana visita
+        <a href="https://www.cocinadominicana.com/" target="_blank" rel="noopener noreferrer">esta página en Wikipedia</a>.
+      </p>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>&copy; 2025 Sabores Criollos. Proyecto de Programación Web.</p>
+    </div>
+  </footer>
+  <script src="Script.js"></script>
+</body>
+</html>
